@@ -37,7 +37,7 @@ Undergraduate in **Chemistry and Materials Science & NanoEngineering at Rice Uni
 | Repository | What it contains |
 |---|---|
 | [gese-glucose-biosensor](https://github.com/maximilian-kopp/gese-glucose-biosensor) | Stated results, methods parameters, figures from the published papers/report, and Python scripts that recompute the stated values |
-| [inkjet-ultrasonic-sensor](https://github.com/maximilian-kopp/inkjet-ultrasonic-sensor) | Localization tables, sensor-response data, manuscript figures, Lamb-wave and reproduction scripts |
+| [inkjet-ultrasonic-sensor](https://github.com/maximilian-kopp/inkjet-ultrasonic-sensor) | Localization tables, sensor-response data, manuscript figures, Lamb-wave and reproduction scripts. U.S. Navy & Air Force recognized |
 | [printable-oled-humidity-sensor](https://github.com/maximilian-kopp/printable-oled-humidity-sensor) | AC electroluminescent humidity indicator: device stack, fabrication parameters, stated results |
 | [vitasensor](https://github.com/maximilian-kopp/vitasensor) | Documentation of the lab-stage glucose-sensing prototype (third generation) |
 | [kopp-foundation](https://github.com/maximilian-kopp/kopp-foundation) | Kopp Foundation for Diabetes, a youth-led 501(c)(3) for university-chapter Type 1 diabetes awareness and student support |
@@ -54,6 +54,8 @@ Optical polarimetry · machine-learning calibration · ultrasonic testing · ink
 
 ### Selected honors
 
-S.-T. Yau High School Science Award, Bronze Medal in Physics (North America), 2024 · National JSHS, 3rd Place, 2024 · Conrad Challenge Finalist, 2025 · W.L. Gore & Associates Engineering First Award, 2025 · Philadelphia Inno 25 Under 25, 2025
+S.-T. Yau High School Science Award, Bronze Medal in Physics (North America), 2024 · National JSHS, 3rd Place (Dept. of Defense), 2024 · Conrad Challenge Finalist, 2025 · U.S. Navy Environmental Science Award, 2025 · Air Force Certificate of Achievement, 2025 · W.L. Gore & Associates Engineering First Award, 2025 · Philadelphia Inno 25 Under 25, 2025
+
+Presented to the U.S. Chief of Naval Research; commended by ONR and AFRL.
 
 Contact: [maxkopp2030@gmail.com](mailto:maxkopp2030@gmail.com) · mbk6@rice.edu
