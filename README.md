@@ -32,14 +32,24 @@ Undergraduate in **Chemistry and Materials Science & NanoEngineering at Rice Uni
 
 **Patent applications:** three U.S. patent applications, covering a non-invasive optical health-monitoring device and inkjet-printed ultrasonic sensors for structural health monitoring.
 
+### Research notes (maxkopptech.com)
+
+Longer technical write-ups, each tied to a paper or project above:
+
+| Topic | Note |
+|---|---|
+| GeSe glucose sensing | [How GeSe reads polarization without a polarizer](https://maxkopptech.com/gese-polarizer-free-glucose-sensing/) · [Is it really optical rotation? A control experiment](https://maxkopptech.com/is-it-optical-rotation-glucose-control-experiment/) · [Gradient boosting on a glucose photocurrent signal](https://maxkopptech.com/gradient-boosting-glucose-calibration/) |
+| Fabrication and regression | [Building a GeSe photodetector on PET](https://maxkopptech.com/exfoliating-gese-onto-pet-photodetector/) · [Normal equation vs gradient descent](https://maxkopptech.com/fitting-glucose-data-normal-equation-vs-gradient-descent/) · [Polarizer-free polarimetry vs bench instruments](https://maxkopptech.com/polarizer-free-polarimetry-vs-bench-instruments/) |
+| Printed ultrasonic sensors | [How echoes locate a defect in a plate](https://maxkopptech.com/ultrasonic-defect-localization-time-of-flight/) · [Printing PVDF sensors on a desktop inkjet](https://maxkopptech.com/printing-pvdf-ultrasonic-sensors-on-a-desktop-inkjet/) · [Next experiments](https://maxkopptech.com/next-experiments-printed-ultrasonic-sensors/) |
+
 ### Repositories
 
 | Repository | What it contains |
 |---|---|
-| [gese-glucose-biosensor](https://github.com/maximilian-kopp/gese-glucose-biosensor) | Stated results, methods parameters, figures from the published papers/report, and Python scripts that recompute the stated values |
-| [inkjet-ultrasonic-sensor](https://github.com/maximilian-kopp/inkjet-ultrasonic-sensor) | Localization tables, sensor-response data, manuscript figures, Lamb-wave and reproduction scripts. U.S. Navy & Air Force recognized |
-| [printable-oled-humidity-sensor](https://github.com/maximilian-kopp/printable-oled-humidity-sensor) | AC electroluminescent humidity indicator: device stack, fabrication parameters, stated results |
-| [vitasensor](https://github.com/maximilian-kopp/vitasensor) | Documentation of the lab-stage glucose-sensing prototype (third generation) |
+| [gese-glucose-biosensor](https://github.com/maximilian-kopp/gese-glucose-biosensor) | Stated results, methods, figures from the published papers/report, Python scripts that recompute the stated values, phase-fitting and error-budget tools, and a validation comparison on the published numbers |
+| [inkjet-ultrasonic-sensor](https://github.com/maximilian-kopp/inkjet-ultrasonic-sensor) | Localization tables, sensor-response data, manuscript figures, Lamb-wave and reproduction scripts, plus a time-of-flight geometry solver and a printed-element circuit model. U.S. Navy & Air Force recognized |
+| [printable-oled-humidity-sensor](https://github.com/maximilian-kopp/printable-oled-humidity-sensor) | AC electroluminescent humidity indicator: device stack, fabrication parameters, summary results and analysis scripts |
+| [vitasensor](https://github.com/maximilian-kopp/vitasensor) | Lab-stage glucose-sensing prototype (third generation): requirement-level architecture, development history, and an evidence-status page |
 | [kopp-foundation](https://github.com/maximilian-kopp/kopp-foundation) | Kopp Foundation for Diabetes, a youth-led 501(c)(3) for university-chapter Type 1 diabetes awareness and student support |
 
 ### Tools
